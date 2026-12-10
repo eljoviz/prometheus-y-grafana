@@ -47,6 +47,9 @@
 8. [**8. Tarea Práctica: Monitorización de Bases de Datos MariaDB**](8.md)
    - Despliegue y configuración de `mysqld_exporter`, creación del usuario de monitorización en MariaDB con privilegios mínimos (`PROCESS`, `REPLICATION CLIENT`, `SELECT`), integración en Prometheus y cuadro de mando de MySQL/MariaDB en Grafana.
 
+9. [**9. Monitorización de un Servidor Web (Apache2)**](9.md)
+   - Activación de `mod_status` (`/server-status?auto`) en Apache2, despliegue de `prometheus-apache-exporter` (puerto `:9117`), integración en Prometheus, dashboard en Grafana y prueba de carga con `ab`.
+
 ---
 
 ## 🏛️ Mapa de Puertos y Servicios del Entorno
@@ -57,7 +60,9 @@
 | **Grafana** | `3000` | HTTP | Interfaz web de visualización y cuadros de mando |
 | **Node Exporter** | `9100` | HTTP | Exportador de telemetría del sistema operativo del host |
 | **MariaDB Exporter** | `9104` | HTTP | Exportador de métricas de rendimiento y estado del SGBD |
+| **Apache2 Exporter** | `9117` | HTTP | Exportador de métricas de peticiones y workers de Apache2 |
 | **MariaDB Server** | `3306` | TCP | Motor de bases de datos relacional |
+| **Apache2 HTTP Server** | `80` / `443` | HTTP/S | Servidor web monitorizado mediante `mod_status` |
 
 ---
 
